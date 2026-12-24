@@ -2,11 +2,6 @@ Módulo de Gestión de Préstamos Bibliotecarios (Java 17)
 
 Ejecutar desde esta carpeta:
 
-  Linux / macOS:
-    javac -encoding UTF-8 -d out $(find src test -name "*.java")
-    java -cp out ec.universidad.biblioteca.Main
-    java -cp out PruebasPrestamo
-
   Windows (PowerShell):
     javac -encoding UTF-8 -d out (Get-ChildItem -Recurse src,test -Filter *.java).FullName
     java -cp out ec.universidad.biblioteca.Main
